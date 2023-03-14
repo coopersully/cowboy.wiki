@@ -1,4 +1,4 @@
-![Cowboy Splash Header](https://i.imgur.com/1LSWN5u.png)
+![Cowboy Splash Header](https://i.imgur.com/9crpsc8.png)
 
 Welcome to the official documentation for Cowboy. Click on any of the topics below to explore them.
 
