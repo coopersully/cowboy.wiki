@@ -1,4 +1,4 @@
-![Requirements Section Title](https://i.imgur.com/g5Jkv5Z.png)
+![Requirements Section Title](https://i.imgur.com/bcsS787.png)
 
 ## **Requires PaperMC**
 **The Cowboy plugin requires PaperMC** or its forks (i.e. Purpur) that extend PaperMC to function properly.
